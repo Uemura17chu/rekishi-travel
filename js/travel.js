@@ -139,6 +139,7 @@
       '<div class="logo">' + C.icon + ' ' + esc(C.title) + '</div><div class="sub">' + esc(C.sub) + '</div>' +
       '<div class="card"><div class="who">' + G + '年　' + esc(NUM) + '　' + esc(T.name || "") + (TESTER ? '　<span class="tmark">先生の確認用</span>' : '') + '</div>' +
       '<p class="hint" style="margin:4px 0 0">読んだ話 ' + readCount() + ' / ' + L.length + '　　星のかけら ★' + S.stars + '（もらった数 ' + S.starGot + '）</p></div>' +
+      (C.notice ? '<div class="card" style="padding:10px 14px"><b>🚧 ' + esc(C.notice) + '</b></div>' : '') +
       '<div class="card"><div class="hint">' + esc(m.part || "") + '</div><div class="h1">第' + m.n + '話　' + esc(m.t) + '</div><div class="hint">' + esc(m.sub || "") + '</div>' +
       '<button class="btn gold" id="go">' + (S.eps[m.n] && S.eps[m.n].sc ? "つづきから読む" : "読む") + '</button></div>' +
       '<button class="btn gray" id="list">📚 話をえらぶ</button><button class="btn gray" id="wallet">★ 星のかけら（' + S.stars + '）</button>';
@@ -175,7 +176,7 @@
   function notYet(n) {
     var m = meta(n);
     app.innerHTML = bar("第" + n + "話", true) + '<div class="card"><div class="h1">第' + n + '話　' + esc(m.t) + '</div>' +
-      '<p>この話は、いま作っています。できあがるまで、もう少し待っていてね。</p></div>';
+      '<p style="font-size:18px;font-weight:800">🚧 制作中です</p><p class="hint">できあがったら、ここで読めるようになります。もう少し待っていてね。</p></div>';
     wireBack();
   }
   function head(n, ep, i) { return bar("第" + n + "話　" + esc(meta(n).t), true) + '<div class="prog"><i style="width:' + Math.round(i / ep.scenes.length * 100) + '%"></i></div>'; }
