@@ -12,7 +12,7 @@ window.TCONF = {
   "#7a2232"
  ],
  "factTitle": "📜 ほんとうの歴史",
- "notice": "第1〜9話は読めます。第10話から先は制作中です。",
+ "notice": "第1〜10話は読めます。第11話から先は制作中です。",
  "studentsOpen": true,
  "studentEps": [
   1,
@@ -23,14 +23,15 @@ window.TCONF = {
   6,
   7,
   8,
-  9
+  9,
+  10
  ],
  "openTravels": [
   "rekishi",
   "chiri",
   "koumin"
  ],
- "ver": "s11",
+ "ver": "s12",
  "repo": "rekishi-travel"
 };
 window.TEP = {};
