@@ -410,6 +410,7 @@
   function wallet() {
     app.innerHTML = bar("★ 星のかけら", true) + '<div class="card"><div class="h1">★ ' + S.stars + ' こ（' + (S.stars * STAR_PT) + 'ポイント分）</div>' +
       '<p class="hint">星のかけら1つ＝500ポイント分。好きなときに、単語トラベルのコインにかえられます。これまでにもらった数：' + S.starGot + '</p>' +
+      '<p class="hint">星のかけらは、今使っているiPad（またはスマートフォン）の中にしか残りません。iPadからスマートフォンに変えるときは、先にコインにかえておいてね。</p>' +   // 1/2 上村先生
       (S.stars ? '<button class="btn gold" id="one">1つだけコインにかえる（+500）</button>' + (S.stars > 1 ? '<button class="btn gray" id="all">全部コインにかえる（+' + (S.stars * STAR_PT) + '）</button>' : '') :
         '<p>話の途中のゲームや、読み終わったあとの「ことばのおさらい」をやると、星のかけらが降ってきます。</p>') + '</div>';
     wireBack();
